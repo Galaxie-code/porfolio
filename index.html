@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erika Mpouli — Portfolio</title>
+<meta name="description" content="Erika Mpouli, profil multipotent : développement assisté par IA, sites et SaaS WordPress, illustration de livres par IA, test d'applications, gestion de projet Scrum, régie vidéo et livestream.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: chaleureuse, vive, sûre d'elle — une créatrice multipotente qui parle aux clients
+   IDEA: un réseau vivant — chaque compétence est un nœud lumineux relié aux autres, Erika au centre
+   PICTURE: constellation animée interactive dans le héros, orbite cliquable des compétences
+   COLOUR and TYPE: crème, terracotta, sauge, encre, or ; Fraunces titres, DM Sans texte, JetBrains Mono pour les touches tech
+   LAYOUT: héros plein écran, bande défilante d'outils, orbite, réalisations filtrables, méthode, contact */
+:root{color-scheme:light dark;
+--bg:light-dark(#FBF6EE,#141A2B);--paper:light-dark(#FFFFFF,#1E2539);--ink:light-dark(#1F2A44,#F3EDE2);
+--soft:light-dark(#5A6175,#B4AEA4);--terra:light-dark(#C8553D,#EE7F63);--sage:light-dark(#4F8A68,#8CC4A0);
+--gold:light-dark(#D99A1E,#F2BE4B);--sand:light-dark(#F1E4D1,#262E47);--line:light-dark(#E7DCCB,#323A57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.06;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.6vw,52px)}h3{font-size:22px}p{margin:0}a{color:inherit}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px);position:relative}.wrap{max-width:1240px;margin:0 auto;position:relative}
+.lede{color:var(--soft);max-width:60ch;margin-top:14px;font-size:18px}
+.mono{font-family:"JetBrains Mono",monospace;font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:700 16px "DM Sans",sans-serif;text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px -10px color-mix(in srgb,var(--terra) 70%,transparent)}
+.btn.fill{background:linear-gradient(120deg,var(--terra),var(--gold));border-color:transparent;color:#fff}
+.btn.wa{background:#25D366;border-color:#25D366;color:#073B1C}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--terra),var(--gold),var(--sage));z-index:50}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font-family:Fraunces,serif;font-size:26px;font-weight:700;text-decoration:none}.logo i{color:var(--terra);font-style:normal}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav ul a{display:inline-block;padding:10px 14px;text-decoration:none;font-weight:500;border-radius:10px;transition:background .2s}
+nav ul a:hover{background:var(--sand)}
+@media(max-width:820px){nav ul{display:none}}
+</style>
+<div id="prog"></div>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Erika<i>.</i></a>
+  <ul><li><a href="#competences">Compétences</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#methode">Méthode</a></li><li><a href="#contact">Contact</a></li></ul>
+  <a class="btn fill" href="#contact" style="min-height:44px;padding:0 20px">Me confier un projet</a>
+</div></nav>
+
+<style>
+.hero{min-height:calc(100svh - 70px);display:grid;align-items:center;overflow:hidden;padding-top:40px}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;animation:float 14s ease-in-out infinite alternate}
+.b1{width:440px;height:440px;background:var(--terra);top:-120px;right:-80px}
+.b2{width:380px;height:380px;background:var(--sage);bottom:-140px;left:-100px;animation-delay:-5s}
+.b3{width:260px;height:260px;background:var(--gold);top:40%;left:45%;animation-delay:-9s;opacity:.3}
+@keyframes float{to{transform:translate(40px,-50px) scale(1.12)}}
+.hero .wrap{z-index:2;width:100%;pointer-events:none}.hero .wrap a,.hero .wrap button{pointer-events:auto}
+.chip{display:inline-flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:500;font-size:15px;box-shadow:0 6px 20px -12px rgba(31,42,68,.4)}
+.dot{width:10px;height:10px;border-radius:50%;background:#25D366;box-shadow:0 0 0 0 #25D36688;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px #25D36600}}
+.hero h1{font-size:clamp(50px,8.6vw,118px);line-height:.95;letter-spacing:-.03em;margin-top:26px;max-width:12ch}
+.hero h1 em{font-style:italic;font-weight:400;background:linear-gradient(100deg,var(--terra),var(--gold) 60%,var(--sage));-webkit-background-clip:text;background-clip:text;color:transparent}
+.typed{margin-top:26px;font-size:clamp(20px,2.6vw,28px);font-family:Fraunces,serif;min-height:1.4em}
+.typed b{color:var(--terra);font-weight:700}
+.typed .car{display:inline-block;width:3px;height:1em;background:var(--terra);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero .lede{font-size:19px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.scroll-hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:2;color:var(--soft);font-size:14px;display:grid;justify-items:center;gap:6px}
+.scroll-hint span{width:24px;height:38px;border:2px solid currentColor;border-radius:14px;position:relative}
+.scroll-hint span::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:currentColor;animation:wheel 1.6s infinite}
+@keyframes wheel{to{transform:translateY(12px);opacity:0}}
+</style>
+<header class="band hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="chip"><span class="dot"></span>Disponible pour de nouvelles missions</span>
+    <h1>Erika Mpouli, <em>multipotente</em> par nature.</h1>
+    <p class="typed" aria-live="polite">Je suis <b id="typed"></b><span class="car"></span></p>
+    <p class="lede">Du code assisté par l'IA à l'illustration de livres, des tests d'applications à la régie de vos directs : une seule interlocutrice, plusieurs talents, un projet mené de bout en bout.</p>
+    <div class="cta">
+      <a class="btn fill" href="#realisations">Voir mon travail</a>
+      <a class="btn wa" href="https://wa.me/237673830005?text=Bonjour%20Erika%2C%20j%27ai%20vu%20ton%20portfolio%20et%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><span></span>Défiler</div>
+</header>
+
+<style>
+.marq{background:var(--ink);color:var(--bg);overflow:hidden;padding:18px 0;border-block:1px solid var(--line)}
+.track{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+.track span{font-family:"JetBrains Mono",monospace;font-size:16px;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.track span::after{content:"✦";color:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-label="Outils maîtrisés"><div class="track" id="track"></div></div>
+
+<style>
+#competences{overflow:hidden}
+.sk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:44px}
+.orbit{position:relative;aspect-ratio:1;width:100%;max-width:540px;justify-self:center}
+.ring{position:absolute;inset:6%;border:1.5px dashed color-mix(in srgb,var(--terra) 45%,transparent);border-radius:50%;animation:spin 60s linear infinite}
+.ring.r2{inset:24%;border-color:color-mix(in srgb,var(--sage) 50%,transparent);animation-direction:reverse;animation-duration:44s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.core{position:absolute;inset:36%;border-radius:50%;background:linear-gradient(140deg,var(--terra),var(--gold));display:grid;place-items:center;text-align:center;color:#fff;font-family:Fraunces,serif;font-size:clamp(18px,2.4vw,26px);line-height:1.1;box-shadow:0 20px 60px -20px var(--terra)}
+.core small{display:block;font:500 12px "DM Sans",sans-serif;opacity:.9;margin-top:4px}
+.node{position:absolute;width:clamp(64px,9vw,86px);aspect-ratio:1;margin:calc(clamp(64px,9vw,86px)/-2) 0 0 calc(clamp(64px,9vw,86px)/-2);border-radius:50%;border:2px solid var(--line);background:var(--paper);display:grid;place-items:center;cursor:pointer;transition:transform .3s,border-color .3s,box-shadow .3s;padding:0}
+.node svg{width:42%;height:42%;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.node:hover,.node[aria-pressed=true]{transform:scale(1.14);border-color:var(--c);box-shadow:0 0 0 8px color-mix(in srgb,var(--c) 22%,transparent)}
+.node[aria-pressed=true]{background:var(--c)}.node[aria-pressed=true] svg{stroke:#fff}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,3vw,40px);position:relative;overflow:hidden}
+.panel::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--pc,var(--terra));transition:background .4s}
+.panel .num{color:var(--pc);font-weight:700}
+.panel h3{font-size:clamp(26px,3vw,34px);margin:8px 0 12px}
+.panel p{color:var(--soft)}
+.panel ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.panel li{display:flex;gap:12px;align-items:flex-start}
+.panel li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--pc);margin-top:9px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tools span{font-family:"JetBrains Mono",monospace;font-size:13px;padding:5px 12px;border-radius:8px;background:var(--sand)}
+.fade{animation:fadein .45s ease}@keyframes fadein{from{opacity:0;transform:translateY(10px)}}
+.hint{font-size:14px;color:var(--soft);text-align:center;margin-top:10px}
+@media(max-width:900px){.sk{grid-template-columns:1fr}.orbit{max-width:420px}}
+</style>
+<section class="band" id="competences"><div class="wrap">
+  <div class="rv"><h2>Sept métiers, une seule vision</h2>
+  <p class="lede">Être multipotente, c'est relier des savoir-faire que d'autres séparent. Cliquez sur chaque compétence pour la découvrir.</p></div>
+  <div class="sk">
+    <div class="rv">
+      <div class="orbit" id="orbit"><div class="ring"></div><div class="ring r2"></div><div class="core">Erika<small>multipotente</small></div></div>
+      <p class="hint">Touchez une icône</p>
+    </div>
+    <div class="panel rv" id="panel" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<style>
+#realisations{background:var(--sand)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.filters button{font:500 15px "DM Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;transition:all .25s}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters button b{font-family:"JetBrains Mono",monospace;font-size:12px;margin-left:6px;opacity:.65}
+.morew{display:flex;justify-content:center;margin-top:36px}.morew b{font-family:'JetBrains Mono',monospace;font-size:13px;background:var(--terra);color:#fff;border-radius:999px;padding:2px 9px}#more span{transition:transform .25s}#more:hover span{transform:translateY(3px)}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px;margin-top:32px}
+.w{background:var(--paper);border-radius:24px;overflow:hidden;border:1px solid var(--line);transition:transform .35s,box-shadow .35s;transform-style:preserve-3d;display:flex;flex-direction:column}
+.w:hover{box-shadow:0 26px 50px -24px rgba(31,42,68,.45)}
+.w .vis{aspect-ratio:16/10;position:relative;overflow:hidden;background:var(--ink)}
+.w .vis img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.w:hover .vis img{transform:scale(1.06)}
+.w .vis button{all:unset;position:absolute;inset:0;cursor:zoom-in}
+.br{position:absolute;inset:0;padding:14px;display:flex;flex-direction:column}
+.br .bar{display:flex;gap:6px;align-items:center;background:rgba(255,255,255,.16);border-radius:10px;padding:8px 10px}
+.br .bar i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.7)}
+.br .bar span{font-family:"JetBrains Mono",monospace;font-size:12px;color:#fff;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.br .nm{margin:auto 0;text-align:center;font-family:Fraunces,serif;font-size:clamp(30px,3.4vw,42px);color:#fff;letter-spacing:-.01em}
+.br .sh{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-100%);transition:transform .9s}
+.w:hover .br .sh{transform:translateX(100%)}
+.tag{position:absolute;right:14px;bottom:14px;background:rgba(255,255,255,.94);color:#1F2A44;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;z-index:1}
+.w .bd{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.w .bd p{color:var(--soft);font-size:16px}
+.w .go{margin-top:auto;font-weight:700;color:var(--terra);text-decoration:none;display:inline-flex;gap:8px;align-items:center;min-height:44px}
+.w .go:hover span{transform:translateX(4px)}.w .go span{transition:transform .2s}
+.stk{display:flex;flex-wrap:wrap;gap:6px}.stk span{font-size:12px;font-family:"JetBrains Mono",monospace;background:var(--sand);padding:3px 9px;border-radius:6px}
+#lb{position:fixed;inset:0;z-index:60;background:rgba(15,20,35,.88);display:none;place-items:center;padding:20px}
+#lb.on{display:grid}#lb img{max-width:100%;max-height:82vh;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#lb p{color:#fff;text-align:center;margin-top:12px}
+#lb button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#1F2A44;font-size:24px;cursor:pointer}
+</style>
+<section class="band" id="realisations"><div class="wrap">
+  <div class="head rv"><div><h2>Mon travail parle pour moi</h2>
+  <p class="lede">Des sites et SaaS d'intelligence artificielle conçus sur WordPress, des illustrations de livres assistées par l'IA et des productions en direct.</p></div></div>
+  <div class="filters" id="filters" role="group" aria-label="Filtrer les réalisations"></div>
+  <div class="works" id="works"></div>
+  <div class="morew"><button type="button" class="btn" id="more" aria-controls="works"></button></div>
+</div></section>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Agrandissement"><div><img id="lbImg" alt=""><p id="lbCap"></p></div><button type="button" id="lbX" aria-label="Fermer">×</button></div>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px;margin-top:44px;counter-reset:s}
+.st{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:26px;position:relative;overflow:hidden}
+.st::after{counter-increment:s;content:counter(s);position:absolute;right:16px;top:-8px;font:700 96px Fraunces,serif;color:color-mix(in srgb,var(--sage) 22%,transparent)}
+.st h3{margin-bottom:8px;position:relative}.st p{color:var(--soft);position:relative}
+.st .ln{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--terra),var(--gold));width:0;transition:width 1.2s .3s;margin-bottom:18px}
+.st.in .ln{width:56px}
+</style>
+<section class="band" id="methode"><div class="wrap">
+  <div class="rv"><h2>Comment on travaille ensemble</h2><p class="lede">Une méthode agile, claire et rassurante, que votre projet soit un site, une application, un livre illustré ou un événement en direct.</p></div>
+  <div class="steps">
+    <div class="st rv"><div class="ln"></div><h3>On échange</h3><p>Vous me décrivez votre besoin ; je reformule par écrit pour que tout soit clair dès le départ.</p></div>
+    <div class="st rv"><div class="ln"></div><h3>Je planifie</h3><p>Devis, planning et tableau de suivi partagé (Trello ou Jira) pour voir chaque avancée.</p></div>
+    <div class="st rv"><div class="ln"></div><h3>Je crée et je teste</h3><p>Livraisons par étapes courtes ; chaque fonction est testée avant de vous être remise.</p></div>
+    <div class="st rv"><div class="ln"></div><h3>Je livre et j'accompagne</h3><p>Mise en ligne, prise en main et suivi après livraison.</p></div>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--ink);color:var(--bg);overflow:hidden}
+#contact .lede{color:color-mix(in srgb,var(--bg) 72%,transparent)}
+#contact .blob{opacity:.25}
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.wabig{display:flex;align-items:center;gap:16px;margin-top:32px;padding:20px 22px;border-radius:22px;background:#25D366;color:#073B1C;text-decoration:none;transition:transform .25s}
+.wabig:hover{transform:translateY(-4px) rotate(-.5deg)}
+.wabig svg{width:44px;height:44px;flex:none}
+.wabig b{display:block;font-size:20px}.wabig small{font-size:15px}
+.soc{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border-radius:14px;background:color-mix(in srgb,var(--bg) 10%,transparent);text-decoration:none;font-weight:500}
+.soc a:hover{background:color-mix(in srgb,var(--bg) 18%,transparent)}
+form{background:var(--bg);color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,36px);display:grid;gap:16px;position:relative}
+label{font-weight:500;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 4px color-mix(in srgb,var(--terra) 18%,transparent)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.msg{font-size:15px;min-height:1.4em}
+@media(max-width:880px){.ct{grid-template-columns:1fr}}
+@media(max-width:520px){.row{grid-template-columns:1fr}.acts .btn{width:100%}}
+</style>
+<section class="band" id="contact">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap ct">
+  <div class="rv">
+    <h2>Parlons de votre projet</h2>
+    <p class="lede">Un site ou un SaaS à créer, une application à tester, un livre à illustrer ou un événement à diffuser en direct ? Je réponds vite.</p>
+    <a class="wabig" href="https://wa.me/237673830005?text=Bonjour%20Erika%2C%20j%27ai%20vu%20ton%20portfolio%20et%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="#073B1C"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+      <span><b>Discutons sur WhatsApp</b><small>Ma messagerie professionnelle · réponse rapide</small></span></a>
+    <div class="soc">
+      <a href="https://www.linkedin.com/in/erika-mpouli-215049359/" target="_blank" rel="noopener">Me suivre sur LinkedIn ↗</a>
+    </div>
+  </div>
+  <form name="contact" method="POST" action="https://formsubmit.co/erikaleila704@gmail.com" id="form" class="rv">
+    <input type="hidden" name="_subject" value="Nouveau message depuis ton portfolio">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <div class="row">
+      <label>Votre nom<input name="nom" id="fNom" required autocomplete="name"></label>
+      <label>Votre e-mail<input type="email" name="email" id="fMail" required autocomplete="email"></label>
+    </div>
+    <label>Service souhaité
+      <select name="service" id="fSvc"></select></label>
+    <label>Votre projet<textarea name="message" id="fMsg" required placeholder="Décrivez votre besoin, vos délais et votre budget si vous le connaissez."></textarea></label>
+    <div class="acts">
+      <button class="btn fill" type="submit">Envoyer par e-mail</button>
+      <a class="btn wa" id="toWa" href="https://wa.me/237673830005" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+    </div>
+    <p class="msg" id="msg" role="status"></p>
+  </form>
+</div></section>
+
+<style>
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--soft);font-size:15px}
+.fwa{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(7,59,28,.6);animation:bob 3s ease-in-out infinite}
+.fwa svg{width:32px;height:32px}
+@keyframes bob{50%{transform:translateY(-6px)}}
+</style>
+<footer><div class="wrap"><span>© <span id="yr"></span> Erika Mpouli · Douala, Cameroun</span><a href="#top">Haut de page ↑</a></div></footer>
+<a class="fwa" href="https://wa.me/237673830005?text=Bonjour%20Erika%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener" aria-label="Écrire à Erika sur WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<script>
+{
+const WA='237673830005';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Compétences */
+const skills=[
+ {c:'#C8553D',t:'Développement assisté par IA',d:"Ma spécialité : je combine les meilleurs outils d'IA et une vraie base de développeuse pour livrer vite des applications, SaaS et sites fiables.",l:["Applications web et SaaS livrés en un temps record","Prototypes et MVP pour tester une idée rapidement","Intégration de fonctions IA dans vos produits","Code relu, compris et maîtrisé, pas seulement généré"],tools:['Next.js','React','WordPress','IA générative'],i:'<path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8z"/>'},
+ {c:'#D99A1E',t:'Sites et SaaS WordPress',d:"Des sites vitrines et des plateformes SaaS complètes, élégants, rapides et adaptés au téléphone.",l:["Sites vitrines et landing pages","Plateformes SaaS avec espaces membres et abonnements","Mise en ligne, référencement de base et maintenance"],tools:['WordPress','Next.js','React'],i:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/>'},
+ {c:'#4F8A68',t:'Illustration de livres par IA',d:"J'illustre vos livres, bandes dessinées et histoires avec l'IA : personnages cohérents d'une page à l'autre, ambiances fidèles à votre texte.",l:["Fiches de design de personnages","Planches de bande dessinée avec bulles","Illustrations narratives et couvertures"],tools:['IA générative','Direction artistique','Mise en page'],i:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>'},
+ {c:'#2F7F8F',t:'Rédaction web',d:"Des textes clairs et persuasifs qui transforment les visiteurs en clients, pensés pour vos lecteurs comme pour Google.",l:["Textes de pages de site et de landing pages","Articles de blog et contenus de fond","Fiches produits et textes pour les réseaux sociaux","Optimisation du référencement naturel (SEO)"],tools:['SEO','Copywriting','WordPress'],i:'<path d="M4 6h16M4 12h10M4 18h13"/><path d="M19 15l2 2-4 4h-2v-2z"/>'},
+ {c:'#1F2A44',t:"Test d'applications",d:"Je teste votre application comme vos utilisateurs le feront, avant eux, et je documente tout avec rigueur.",l:["Rédaction des spécifications fonctionnelles générales (SFG) et détaillées (SFS)","Cas de test et campagnes de recette","Validation des maquettes UI/UX et suivi des anomalies"],tools:['Squash','SFG / SFS','Recette'],i:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>'},
+ {c:'#7A5C9E',t:'Gestion de projet agile',d:"Je pilote vos projets avec la méthode Scrum : objectifs clairs, sprints courts, équipe alignée, client informé.",l:["Organisation en sprints et suivi des tâches","Animation des équipes et des priorités","Tableaux de bord partagés avec le client"],tools:['Scrum','Trello','Jira'],i:'<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>'},
+ {c:'#E0453A',t:'Régie vidéo et livestream',d:"Je produis vos événements et podcasts en direct, avec une réalisation multicaméra soignée.",l:["Directs d'événements, conférences et cultes","Podcasts en direct et enregistrés","Diffusion sur YouTube et Facebook"],tools:['YouTube Live','Facebook Live','Multicaméra'],i:'<rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/>'}
+];
+const orbit=document.getElementById('orbit'),panel=document.getElementById('panel');
+skills.forEach((s,k)=>{
+ const a=(k/skills.length)*Math.PI*2-Math.PI/2,b=document.createElement('button');
+ b.className='node';b.type='button';b.style.setProperty('--c',s.c);
+ b.style.left=(50+44*Math.cos(a))+'%';b.style.top=(50+44*Math.sin(a))+'%';
+ b.setAttribute('aria-label',s.t);b.setAttribute('aria-pressed','false');
+ b.innerHTML=`<svg viewBox="0 0 24 24">${s.i}</svg>`;b.dataset.k=k;orbit.appendChild(b);
+});
+let cur=0,auto;
+const show=k=>{cur=k;const s=skills[k];
+ orbit.querySelectorAll('.node').forEach(n=>n.setAttribute('aria-pressed',n.dataset.k==k));
+ panel.style.setProperty('--pc',s.c);
+ panel.innerHTML=`<div class="fade"><span class="num mono">${String(k+1).padStart(2,'0')} / ${String(skills.length).padStart(2,'0')}</span><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tools">${s.tools.map(x=>`<span>${x}</span>`).join('')}</div></div>`;
+};
+orbit.addEventListener('click',e=>{const n=e.target.closest('.node');if(n){clearInterval(auto);show(+n.dataset.k);}});
+show(0);if(!reduce)auto=setInterval(()=>show((cur+1)%skills.length),5000);
+
+/* Typed */
+const roles=['développeuse assistée par IA.','créatrice de sites et SaaS.','illustratrice de livres par IA.','rédactrice web.','testeuse d\'applications.','cheffe de projet Scrum.','régisseuse vidéo et live.'];
+const ty=document.getElementById('typed');
+if(reduce){ty.textContent=roles[0];}else{let r=0,i=0,del=false;const tick=()=>{const w=roles[r];ty.textContent=w.slice(0,i);
+ if(!del&&i<w.length){i++;setTimeout(tick,55);}else if(!del){del=true;setTimeout(tick,1600);}
+ else if(i>0){i--;setTimeout(tick,25);}else{del=false;r=(r+1)%roles.length;setTimeout(tick,250);}};tick();}
+
+/* Marquee */
+const tl=['Next.js','React','WordPress','Développement assisté par IA','Illustration IA','Rédaction web','SEO','Scrum','Trello','Jira','Squash','SFG / SFS','YouTube Live','Facebook Live','Podcast live','SaaS'];
+document.getElementById('track').innerHTML=[...tl,...tl].map(x=>`<span>${x}</span>`).join('');
+
+/* Réalisations */
+const W=[
+ {f:1,cat:'web',t:'VizulabAI',u:'https://www.vizulabai.com/',g:'linear-gradient(135deg,#C8553D,#D99A1E)',d:"SaaS de génération d'images par IA : des visuels créés en quelques secondes à partir d'une simple description.",s:['WordPress','SaaS','Images IA']},
+ {f:1,cat:'web',t:'Vizoforge',u:'https://vizoforge.com/',g:'linear-gradient(135deg,#1F2A44,#C8553D)',d:"Agence et SaaS de génération de vidéos par IA : vidéos à partir de texte, avatars et voix de synthèse, extraits viraux et sous-titres stylisés.",s:['WordPress','SaaS','Vidéo IA']},
+ {cat:'web',t:'LingoQuill',u:'https://www.lingoquill.com/',g:'linear-gradient(135deg,#4F8A68,#1F2A44)',d:"SaaS de création de contenu par IA, pour produire rapidement des textes et contenus prêts à publier.",s:['WordPress','SaaS','Contenu IA']},
+ {cat:'web',t:'ClipGenPro',u:'https://www.clipgenpro.com/',g:'linear-gradient(135deg,#E0453A,#7A5C9E)',d:"SaaS de génération de vidéos professionnelles par IA, sans tournage ni montage.",s:['WordPress','SaaS','Vidéo IA']},
+ {cat:'web',t:'AuthoryAI',u:'https://www.authoryai.com/',g:'linear-gradient(135deg,#D99A1E,#4F8A68)',d:"SaaS de génération de texte par IA : articles, descriptions et écrits produits en quelques clics.",s:['WordPress','SaaS','Texte IA']},
+ {cat:'web',t:'DeepVideoML',u:'https://deepvideoml.com/',g:'linear-gradient(135deg,#7A5C9E,#1F2A44)',d:"SaaS de création de vidéos professionnelles par IA, du texte à la vidéo finale.",s:['WordPress','SaaS','Vidéo IA']},
+ {f:1,cat:'illu',t:'Le Règne de Paix',img:'illu-personnages.webp',pos:'50% 20%',d:"Fiche de design de six personnages : tenues, visages sous plusieurs angles, armes et symboles, cohérents d'une planche à l'autre.",s:['Illustration IA','Character design']},
+ {cat:'illu',t:'Marcher devant sa face',img:'illu-bd-integrite.webp',pos:'50% 50%',d:"Planche de bande dessinée inspirée de Genèse 17:1 : découpage en cases, bulles de dialogue et ambiance nocturne.",s:['Illustration IA','Bande dessinée']},
+ {cat:'illu',t:'Scène de famille',img:'illu-portrait.webp',pos:'50% 40%',d:"Illustration narrative en noir et blanc pour un livre : décor intérieur détaillé et émotion des personnages.",s:['Illustration IA','Livre']},
+ {f:1,cat:'live',t:'Régie podcast multicaméra',img:'regie-podcast.webp',pos:'50% 60%',d:"Plateau podcast en direct : mélange de quatre caméras, console audio, éclairage et diffusion en ligne.",s:['Livestream','Podcast','Multicaméra']}
+];
+const cats=[['tout','Tout'],['web','Sites et SaaS'],['illu','Illustration IA'],['live','Régie et live']];
+let cf='tout',open=false;
+const fl=document.getElementById('filters'),wk=document.getElementById('works');
+const card=(w,n)=>{
+ const vis=w.img?`<div class="vis"><img src="${w.img}" alt="${w.t}" loading="lazy" style="object-position:${w.pos}"><button type="button" data-n="${n}" aria-label="Agrandir ${w.t}"></button><span class="tag">${w.cat==='illu'?'Illustration':'Régie'}</span></div>`
+ :`<div class="vis" style="background:${w.g}"><div class="br"><div class="bar"><i></i><i></i><i></i><span>${w.u.replace(/^https:\/\/(www\.)?/,'').replace(/\/$/,'')}</span></div><div class="nm">${w.t}</div><div class="sh"></div></div><span class="tag">WordPress</span></div>`;
+ return `<article class="w rv">${vis}<div class="bd"><h3>${w.t}</h3><p>${w.d}</p><div class="stk">${w.s.map(x=>`<span>${x}</span>`).join('')}</div>${w.u?`<a class="go" href="${w.u}" target="_blank" rel="noopener">Visiter le site <span>→</span></a>`:''}</div></article>`;
+};
+const drawW=()=>{
+ fl.innerHTML=cats.map(([k,l])=>`<button type="button" data-c="${k}" aria-pressed="${k===cf}">${l}<b>${k==='tout'?W.length:W.filter(w=>w.cat===k).length}</b></button>`).join('');
+ let L=W.map((w,n)=>[w,n]).filter(([w])=>cf==='tout'||w.cat===cf);
+ const lim=cf==='tout'&&!open;if(lim)L=L.filter(([w])=>w.f);
+ wk.innerHTML=L.map(([w,n])=>card(w,n)).join('');
+ mb.hidden=cf!=='tout';mb.innerHTML=open?'Voir moins <span>↑</span>':`Voir plus de réalisations <b>+${W.length-W.filter(w=>w.f).length}</b> <span>↓</span>`;mb.setAttribute('aria-expanded',open);
+ wk.querySelectorAll('.rv').forEach(e=>io.observe(e));
+};
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cf=b.dataset.c;open=false;drawW();}});
+const mb=document.getElementById('more');mb.addEventListener('click',()=>{open=!open;drawW();if(!open)document.getElementById('realisations').scrollIntoView({behavior:reduce?'auto':'smooth'});});
+/* inclinaison 3D */
+wk.addEventListener('pointermove',e=>{if(reduce||e.pointerType!=='mouse')return;const c=e.target.closest('.w');if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-6px)`;});
+wk.addEventListener('pointerout',e=>{const c=e.target.closest('.w');if(c&&!c.contains(e.relatedTarget))c.style.transform='';});
+/* Lightbox */
+const lb=document.getElementById('lb'),li=document.getElementById('lbImg'),lc=document.getElementById('lbCap');
+wk.addEventListener('click',e=>{const b=e.target.closest('.vis button');if(!b)return;const w=W[+b.dataset.n];li.src=w.img;li.alt=w.t;lc.textContent=w.t;lb.classList.add('on');document.getElementById('lbX').focus();});
+const closeLb=()=>lb.classList.remove('on');
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.id==='lbX')closeLb();});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
+
+/* Apparition au défilement */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+drawW();
+
+/* Barre de progression */
+const pg=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;pg.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+
+/* Constellation interactive */
+const cv=document.getElementById('net'),cx=cv.getContext('2d');let P=[],mouse={x:-999,y:-999},cw,ch;
+const cols=['#C8553D','#4F8A68','#D99A1E','#1F2A44'];
+const size=()=>{const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;cw=r.width;ch=r.height;cv.width=cw*d;cv.height=ch*d;cx.setTransform(d,0,0,d,0,0);
+ const n=Math.min(90,Math.round(cw*ch/14000));P=Array.from({length:n},()=>({x:Math.random()*cw,y:Math.random()*ch,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45,r:1.5+Math.random()*2.5,c:cols[Math.random()*4|0]}));};
+const ro=new ResizeObserver(size);ro.observe(cv);
+cv.parentElement.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;});
+cv.parentElement.addEventListener('pointerleave',()=>{mouse.x=mouse.y=-999;});
+const frame=()=>{cx.clearRect(0,0,cw,ch);
+ for(const p of P){const dx=p.x-mouse.x,dy=p.y-mouse.y,d=Math.hypot(dx,dy);if(d<140){p.x+=dx/d*1.2;p.y+=dy/d*1.2;}
+  p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>cw)p.vx*=-1;if(p.y<0||p.y>ch)p.vy*=-1;}
+ for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){cx.strokeStyle=`rgba(200,85,61,${(1-d/130)*.35})`;cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke();}}
+ for(const p of P){cx.fillStyle=p.c;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill();}
+ if(!reduce)requestAnimationFrame(frame);};
+requestAnimationFrame(frame);
+
+/* Formulaire */
+document.getElementById('yr').textContent=new Date().getFullYear();
+const sel=document.getElementById('fSvc');sel.innerHTML=[...skills.map(s=>s.t),'Autre'].map(x=>`<option>${x}</option>`).join('');
+const form=document.getElementById('form'),msg=document.getElementById('msg');
+const waText=()=>encodeURIComponent(`Bonjour Erika, je m'appelle ${form.nom.value||'…'}. Service : ${form.service.value}. ${form.message.value}`);
+const toWa=document.getElementById('toWa'),upd=()=>{toWa.href=`https://wa.me/${WA}?text=${waText()}`;};form.addEventListener('input',upd);upd();
+form.addEventListener('submit',async e=>{e.preventDefault();msg.textContent='Envoi en cours…';
+ try{const r=await fetch(form.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)});
+  if(!r.ok)throw 0;form.reset();msg.textContent='Merci ! Votre message est bien parti, je vous réponds très vite.';}
+ catch(_){msg.textContent="L'envoi par e-mail n'est pas disponible ici : utilisez le bouton « Envoyer sur WhatsApp ».";}
+});
+}
+</script>
+</body>
+</html>
